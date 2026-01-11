@@ -1,0 +1,7 @@
+pandas
+seaborn
+tkinter
+matplotlib
+re
+unittest
+os
